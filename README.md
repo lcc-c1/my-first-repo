@@ -74,7 +74,3 @@
   ```
 - 启动 Tomcat：`./bin/startup.sh`。
 - 访问地址：`http://服务器IP:8080/caiwu/`
-
-## 📝 许可证
-
-该项目采用 MIT 许可证，详情请参阅 LICENSE 文件。
